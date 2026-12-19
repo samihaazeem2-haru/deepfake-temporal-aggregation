@@ -19,9 +19,23 @@ Run all commands from this folder.
 
 ## Expected dataset layout
 
+`build_manifest.py` accepts either of two FF++ layouts. The paper's runs used the first one, the flat c23 download:
+
+```
+<FF++ root>/original/000.mp4 ...
+<FF++ root>/{Deepfakes,Face2Face,FaceSwap,NeuralTextures}/000_003.mp4 ...
+```
+
+or the official layout:
+
 ```
 <FF++ root>/original_sequences/youtube/c23/videos/000.mp4 ...
 <FF++ root>/manipulated_sequences/{Deepfakes,Face2Face,FaceSwap,NeuralTextures}/c23/videos/000_003.mp4 ...
+```
+
+Other folders in the FF++ download, such as `DeepFakeDetection` and `FaceShifter`, are ignored. Celeb-DF (v2):
+
+```
 <Celeb-DF root>/Celeb-real/  <Celeb-DF root>/YouTube-real/  <Celeb-DF root>/Celeb-synthesis/
 <Celeb-DF root>/List_of_testing_videos.txt
 ```
