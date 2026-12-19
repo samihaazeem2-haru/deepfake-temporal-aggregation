@@ -1,0 +1,18 @@
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+# large or licensed data: never commit
+*.pt
+*.pth
+*.npy
+*.zip
+*.mp4
+.venv*/
+__pycache__/
+crops*/

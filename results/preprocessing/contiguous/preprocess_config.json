@@ -1,0 +1,13 @@
+{
+ "manifest": "manifest_official_localpaths.csv",
+ "out_dir": "crops_contig",
+ "log": null,
+ "num_frames": 16,
+ "img_size": 160,
+ "margin": 0.3,
+ "limit_per_dataset": 0,
+ "device": "cuda",
+ "sampling": "contiguous",
+ "ready_out": "manifest_contig_ready.csv",
+ "config_out": null
+}

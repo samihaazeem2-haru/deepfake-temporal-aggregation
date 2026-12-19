@@ -1,0 +1,13 @@
+{
+ "manifest": "manifest_extra_trainfakes.csv",
+ "out_dir": "crops",
+ "log": "crops\\preprocess_log_extra.jsonl",
+ "num_frames": 16,
+ "img_size": 160,
+ "margin": 0.3,
+ "limit_per_dataset": 0,
+ "device": "cuda",
+ "sampling": "uniform",
+ "ready_out": "manifest_extra_trainfakes_ready.csv",
+ "config_out": "crops\\preprocess_config_extra.json"
+}

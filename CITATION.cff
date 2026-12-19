@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Frame Averaging Versus Recurrent Aggregation for Video Face Forgery Detection: A Controlled Comparison on FaceForensics++ and Celeb-DF"
+authors:
+  - family-names: Basharat
+    given-names: Asma
+    affiliation: "Forman Christian College (A Chartered University)"
+  - family-names: Azeem
+    given-names: Samiha
+    affiliation: "Forman Christian College (A Chartered University)"
+preferred-citation:
+  type: conference-paper
+  title: "Frame Averaging Versus Recurrent Aggregation for Video Face Forgery Detection: A Controlled Comparison on FaceForensics++ and Celeb-DF"
+  authors:
+    - family-names: Basharat
+      given-names: Asma
+    - family-names: Azeem
+      given-names: Samiha
+  collection-title: "ICACS 2027"
+  year: 2027

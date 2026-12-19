@@ -1,0 +1,8 @@
+# Colab already ships torch/torchvision/numpy/pandas/opencv/matplotlib. Install only what is missing:
+scikit-learn
+tqdm
+pandas
+matplotlib
+opencv-python-headless
+# face detector (install with --no-deps so it does not replace Colab's torch):
+#   pip install facenet-pytorch --no-deps

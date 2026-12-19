@@ -1,0 +1,113 @@
+{
+ "frame_mean": {
+  "lr_backbone": 5e-05,
+  "lr_head": 0.001,
+  "val_auc": 0.9435444444444443,
+  "all": [
+   {
+    "lr_backbone": 2e-05,
+    "lr_head": 0.0002,
+    "val_auc": 0.9011888888888889
+   },
+   {
+    "lr_backbone": 1e-05,
+    "lr_head": 0.0002,
+    "val_auc": 0.8731
+   },
+   {
+    "lr_backbone": 5e-05,
+    "lr_head": 0.0002,
+    "val_auc": 0.9346222222222221
+   },
+   {
+    "lr_backbone": 1e-05,
+    "lr_head": 0.001,
+    "val_auc": 0.863338888888889
+   },
+   {
+    "lr_backbone": 2e-05,
+    "lr_head": 0.001,
+    "val_auc": 0.913188888888889
+   },
+   {
+    "lr_backbone": 5e-05,
+    "lr_head": 0.001,
+    "val_auc": 0.9435444444444443
+   }
+  ]
+ },
+ "lstm": {
+  "lr_backbone": 5e-05,
+  "lr_head": 0.0002,
+  "val_auc": 0.6800333333333334,
+  "all": [
+   {
+    "lr_backbone": 2e-05,
+    "lr_head": 0.0002,
+    "val_auc": 0.6615
+   },
+   {
+    "lr_backbone": 1e-05,
+    "lr_head": 0.0002,
+    "val_auc": 0.6327277777777778
+   },
+   {
+    "lr_backbone": 5e-05,
+    "lr_head": 0.0002,
+    "val_auc": 0.6800333333333334
+   },
+   {
+    "lr_backbone": 1e-05,
+    "lr_head": 0.001,
+    "val_auc": 0.632838888888889
+   },
+   {
+    "lr_backbone": 2e-05,
+    "lr_head": 0.001,
+    "val_auc": 0.6589555555555555
+   },
+   {
+    "lr_backbone": 5e-05,
+    "lr_head": 0.001,
+    "val_auc": 0.6729111111111111
+   }
+  ]
+ },
+ "lstm_attn": {
+  "lr_backbone": 5e-05,
+  "lr_head": 0.001,
+  "val_auc": 0.9267277777777778,
+  "all": [
+   {
+    "lr_backbone": 2e-05,
+    "lr_head": 0.0002,
+    "val_auc": 0.8495333333333334
+   },
+   {
+    "lr_backbone": 1e-05,
+    "lr_head": 0.0002,
+    "val_auc": 0.8037166666666666
+   },
+   {
+    "lr_backbone": 5e-05,
+    "lr_head": 0.0002,
+    "val_auc": 0.8895222222222222
+   },
+   {
+    "lr_backbone": 1e-05,
+    "lr_head": 0.001,
+    "val_auc": 0.8553777777777779
+   },
+   {
+    "lr_backbone": 2e-05,
+    "lr_head": 0.001,
+    "val_auc": 0.8987166666666665
+   },
+   {
+    "lr_backbone": 5e-05,
+    "lr_head": 0.001,
+    "val_auc": 0.9267277777777778
+   }
+  ]
+ }
+}

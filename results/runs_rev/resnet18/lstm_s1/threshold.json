@@ -1,0 +1,5 @@
+{
+ "threshold": 0.5128755569458008,
+ "val_auc": 0.6821499999999999,
+ "selected_on": "ffpp_c23_val"
+}

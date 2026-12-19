@@ -1,0 +1,10 @@
+{
+ "manifest": "manifest_official.csv",
+ "out_dir": "crops",
+ "log": null,
+ "num_frames": 16,
+ "img_size": 160,
+ "margin": 0.3,
+ "limit_per_dataset": 0,
+ "device": "cuda"
+}
